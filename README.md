@@ -1,5 +1,7 @@
 ![Roberto Fernández Sánchez](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Roberto%20Fern%C3%A1ndez&fontSize=44&desc=DAM%20%C2%B7%20Videojuegos&descSize=18&descAlignY=60)
 
+🇪🇸 Español · 🇬🇧 [English](README.en.md)
+
 # Hola, soy Roberto 👋
 
 Estudio Desarrollo de Aplicaciones Multiplataforma (DAM) en Davante Medac, en Málaga.
