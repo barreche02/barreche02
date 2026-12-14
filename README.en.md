@@ -1,4 +1,4 @@
-![Roberto Fernández Sánchez](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Roberto%20Fern%C3%A1ndez&fontSize=44&desc=DAM%20%C2%B7%20Game%20Development&descSize=18&descAlignY=60)
+![Roberto Fernández Sánchez](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Roberto%20Fern%C3%A1ndez&fontSize=44&fontAlignY=35&desc=DAM%20%C2%B7%20Game%20Development&descSize=18&descAlignY=60)
 
 🇪🇸 [Español](README.md) · 🇬🇧 English
 
