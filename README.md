@@ -38,7 +38,7 @@ Soy curioso, creativo y resolutivo, y me gusta trabajar en equipo.
 |---|---|---|
 | 🎮 [Menú estilo Wii](https://github.com/barreche02/menu-wii) | Homebrew en C/C++ que presenta mi marca personal como un menú de consola. | ✅ Terminado |
 | 🕵️ [Impostor Pokémon](https://github.com/barreche02/impostor-pokemon) | Juego multijugador para Android: descubre quién es del Team Rocket antes de que te contagie. | 🚧 En desarrollo |
-| 🤖 [LoIA](https://claude.ai/artifact/Vaz6VoxZPsEyFk35QcXocz) | Mini-MOBA 2D en el que dos IAs aprenderán compitiendo entre sí. | 🚧 En desarrollo |
+| 🤖 [LoIA](https://github.com/barreche02/LoIA) | Mini-MOBA 2D en el que dos IAs aprenderán compitiendo entre sí. | 🚧 En desarrollo |
 
 ## 📊 Estadísticas
 
