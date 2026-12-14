@@ -36,7 +36,7 @@ I'm curious, creative and a problem-solver, and I enjoy working in a team.
 
 | Project | What it does | Status |
 |---|---|---|
-| 🎮 [Wii-style menu](https://github.com/barreche02/menu-wii) | C/C++ homebrew that presents my personal brand as a console menu. | ✅ Nearly done |
+| 🎮 [Wii-style menu](https://github.com/barreche02/menu-wii) | C/C++ homebrew that presents my personal brand as a console menu. | ✅ Finished |
 | 🕵️ [Impostor Pokémon](https://github.com/barreche02/impostor-pokemon) | Team game: find out who got a different Pokémon. | 🚧 In progress |
 | 🤖 [LoIA](https://claude.ai/artifact/Vaz6VoxZPsEyFk35QcXocz) | 2D mini-MOBA where two AIs will learn by competing against each other. | 🚧 In progress |
 
