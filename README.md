@@ -42,10 +42,6 @@ Soy curioso, creativo y resolutivo, y me gusta trabajar en equipo.
 | 🏡 [Portfolio](https://barreche02.github.io/portfolio/) | Mi presentación convertida en un pueblo pixel art que se recorre como un videojuego. | ✅ Terminado |
 | ☕ [Proyectos de Java · 1º DAM](https://github.com/barreche02/Proyectos-Java-1DAM) | Juegos de consola y aplicaciones del curso, hasta una Pokédex con MySQL, ventana Swing y pruebas JUnit. | ✅ Terminado |
 
-## 📊 Estadísticas
-
-![Estadísticas de GitHub de barreche02](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=barreche02&theme=default)
-
 ## 📫 Contacto
 
 - Portfolio: [barreche02.github.io/portfolio](https://barreche02.github.io/portfolio/)

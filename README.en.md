@@ -42,10 +42,6 @@ I'm curious, creative and a problem-solver, and I enjoy working in a team.
 | 🏡 [Portfolio](https://barreche02.github.io/portfolio/) | My introduction turned into a pixel-art village you explore like a video game. | ✅ Finished |
 | ☕ [Java projects · 1st year DAM](https://github.com/barreche02/Proyectos-Java-1DAM) | Console games and apps from the course, up to a Pokédex with MySQL, a Swing window and JUnit tests. | ✅ Finished |
 
-## 📊 Stats
-
-![barreche02's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=barreche02&theme=default)
-
 ## 📫 Contact
 
 - Portfolio: [barreche02.github.io/portfolio](https://barreche02.github.io/portfolio/)
