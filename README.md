@@ -8,6 +8,8 @@ Estudio Desarrollo de Aplicaciones Multiplataforma (DAM) en Davante Medac, en M�
 Quiero dedicarme a programar videojuegos o proyectos con un lado creativo.
 Soy curioso, creativo y resolutivo, y me gusta trabajar en equipo.
 
+🏡 **¿Prefieres conocerme jugando?** Recorre [mi pueblo pixel art](https://barreche02.github.io/portfolio/): cada edificio cuenta una parte de mí.
+
 ## 🛠️ Tecnologías
 
 **Lenguajes**
@@ -39,7 +41,6 @@ Soy curioso, creativo y resolutivo, y me gusta trabajar en equipo.
 | 🎮 [Menú estilo Wii](https://github.com/barreche02/menu-wii) | Homebrew en C/C++ que presenta mi marca personal como un menú de consola. | ✅ Terminado |
 | 🕵️ [Impostor Pokémon](https://github.com/barreche02/impostor-pokemon) | Juego multijugador para Android: descubre quién es del Team Rocket antes de que te contagie. | 🚧 En desarrollo |
 | 🤖 [LoIA](https://github.com/barreche02/LoIA) | Mini-MOBA 2D en el que dos IAs aprenderán compitiendo entre sí. | 🚧 En desarrollo |
-| 🏡 [Portfolio](https://barreche02.github.io/portfolio/) | Mi presentación convertida en un pueblo pixel art que se recorre como un videojuego. | ✅ Terminado |
 | ☕ [Proyectos de Java · 1º DAM](https://github.com/barreche02/Proyectos-Java-1DAM) | Juegos de consola y aplicaciones del curso, hasta una Pokédex con MySQL, ventana Swing y pruebas JUnit. | ✅ Terminado |
 
 ## 📫 Contacto

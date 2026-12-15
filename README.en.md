@@ -8,6 +8,8 @@ I'm studying Multiplatform Application Development (DAM) at Davante Medac in Má
 I want to work on programming video games or projects with a creative side.
 I'm curious, creative and a problem-solver, and I enjoy working in a team.
 
+🏡 **Rather get to know me by playing?** Explore [my pixel-art village](https://barreche02.github.io/portfolio/): each building tells part of my story.
+
 ## 🛠️ Tech
 
 **Languages**
@@ -39,7 +41,6 @@ I'm curious, creative and a problem-solver, and I enjoy working in a team.
 | 🎮 [Wii-style menu](https://github.com/barreche02/menu-wii) | C/C++ homebrew that presents my personal brand as a console menu. | ✅ Finished |
 | 🕵️ [Impostor Pokémon](https://github.com/barreche02/impostor-pokemon) | Multiplayer Android game: find out who is in Team Rocket before they infect you. | 🚧 In progress |
 | 🤖 [LoIA](https://github.com/barreche02/LoIA) | 2D mini-MOBA where two AIs will learn by competing against each other. | 🚧 In progress |
-| 🏡 [Portfolio](https://barreche02.github.io/portfolio/) | My introduction turned into a pixel-art village you explore like a video game. | ✅ Finished |
 | ☕ [Java projects · 1st year DAM](https://github.com/barreche02/Proyectos-Java-1DAM) | Console games and apps from the course, up to a Pokédex with MySQL, a Swing window and JUnit tests. | ✅ Finished |
 
 ## 📫 Contact
